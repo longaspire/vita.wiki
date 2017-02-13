@@ -16,11 +16,13 @@ You can refer to a [a recent paper](http://www.vldb.org/pvldb/vol9/p1453-li.pdf)
 
 #### Develop Environment Setup
 
-[Click Here](page-setup)
+[Click Here for English Version](page-setup-en)
+[Click Here for Chinese Version](page-setup-cn)
 
 #### How to Use the Software
 
-[Click Here](page-use)
+[Click Here for English Version](page-use-en)
+[Click Here for Chinese Version](page-use-cn)
 
 #### To-Do List
 
