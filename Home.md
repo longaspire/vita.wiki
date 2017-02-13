@@ -2,7 +2,7 @@ Welcome to the vita wiki!
 
 Vita is a generic, user-configurable toolkit for generating different types of indoor mobility data for real-world buildings.
 
-You can refer to a [a recent paper](http://www.vldb.org/pvldb/vol9/p1453-li.pdf) for more details.
+You can refer to [a recent paper](http://www.vldb.org/pvldb/vol9/p1453-li.pdf) for more details.
 
 `Architecture`
 
@@ -26,11 +26,13 @@ You can refer to a [a recent paper](http://www.vldb.org/pvldb/vol9/p1453-li.pdf)
 
 #### To-Do List
 
-+ [Click Here](page-todo)
++ [Click Here for English Version](page-todo-en)
++ [Click Here for Chinese Version](page-todo-cn)
 
 #### Resources Download
 
-+ [Click Here](page-downloads)
++ [Click Here for English Version](page-downloads-en)
++ [Click Here for Chinese Version](page-downloads-cn)
 
 #### Paper Citation
 
