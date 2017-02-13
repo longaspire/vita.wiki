@@ -49,6 +49,6 @@ psql -U postgres template1
 ```
 
 U为大写，加上用户名，选择的数据库。另外，在选择\i 运行 sql 脚本时，lwpostgis.sql\spatial_ref_sys.sql 文件在 postgis 的安装目录中，即 share/contribute
-目录中，在 windows 环境中，postgis.sql 文件对应 linux 的 lwpostgis.sql 文件。
+目录中，在 windows 环境中，postgis.sql 文件对应 linux 的 lwpostgis.sql 文件。（windows版本的postgis.sql\spatial_ref_sys.sql可以在源代码的/sql文件夹中找到）
 
 如果在运行脚本时发生 .dll 文件丢失的错误，建议重新安装 postgis。
