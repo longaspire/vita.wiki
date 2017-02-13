@@ -4,7 +4,7 @@
 
 生成器使用了 PostgreSQL、PostGIS数据库存储DBI数据，大楼的空间信息在经过一次import之后会自动保存到数据库中，所以以上两者都是必要的，另外如果想要使用图形界面来编写生成器的GUI，推荐安装上SWT和Window Builder，会方便的多。
 
-[相关链接下载](page-downloads)
+[相关链接下载](page-downloads-cn)
 
 ## 2. 环境配置
 
