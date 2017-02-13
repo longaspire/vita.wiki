@@ -12,26 +12,26 @@ You can refer to a [a recent paper](http://www.vldb.org/pvldb/vol9/p1453-li.pdf)
 
 #### Project Member
 
-[Click Here](page-members)
++ [Click Here](page-members)
 
 #### Develop Environment Setup
 
-[Click Here for English Version](page-setup-en)
-[Click Here for Chinese Version](page-setup-cn)
++ [Click Here for English Version](page-setup-en)
++ [Click Here for Chinese Version](page-setup-cn)
 
 #### How to Use the Software
 
-[Click Here for English Version](page-use-en)
-[Click Here for Chinese Version](page-use-cn)
++ [Click Here for English Version](page-use-en)
++ [Click Here for Chinese Version](page-use-cn)
 
 #### To-Do List
 
-[Click Here](page-todo)
++ [Click Here](page-todo)
 
 #### Resources Download
 
-[Click Here](page-downloads)
++ [Click Here](page-downloads)
 
 #### Paper Citation
 
-[Click Here](page-paper)
++ [Click Here](page-paper)
