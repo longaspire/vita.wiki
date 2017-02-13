@@ -16,20 +16,20 @@ You can refer to a [a recent paper](http://www.vldb.org/pvldb/vol9/p1453-li.pdf)
 
 #### Develop Environment Setup
 
-[链接](page-setup)
+[Click Here](page-setup)
 
 #### How to Use the Software
 
-[链接](page-use)
+[Click Here](page-use)
 
 #### To-Do List
 
-[链接](page-todo)
+[Click Here](page-todo)
 
 #### Resources Download
 
-[链接](page-downloads)
+[Click Here](page-downloads)
 
 #### Paper Citation
 
-[链接](page-paper)
+[Click Here](page-paper)
