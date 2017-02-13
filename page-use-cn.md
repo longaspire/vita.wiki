@@ -2,7 +2,7 @@
 
 ![软件配色](https://github.com/longaspire/vita/blob/master/docs/wiki/images/gui-design.jpg)
   
-1. 在生成器使用之前，需要确保 IFC 空间模型的数据库已经建立，否则会报数据库不存在的错误。因此，在运行 VITA 之前，需要先执行 datagen.database 中的 DB_Main 产生 moovework 数据库。***同时还需要确保postgis_sample_21已经在对应的postgresql中建立，具体过程可参照[链接](page-setup)中postgis的配置。***
+1. 在生成器使用之前，需要确保 IFC 空间模型的数据库已经建立，否则会报数据库不存在的错误。因此，在运行 VITA 之前，需要先执行 datagen.database 中的 DB_Main 产生 moovework 数据库。**同时还需要确保postgis_sample_21已经在对应的postgresql中建立，具体过程可参照[链接](page-setup-cn)中postgis的配置。**
   
 2. 进入界面后，先选择要上传的地图，然后 import 到数据库中，注意导入到数据库中后，会生成 13 张表，其中 12 张为 IFC 文件中的空间数据，另一张为 spatial database 的数据库模板。
   
