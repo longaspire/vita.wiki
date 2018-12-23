@@ -1,7 +1,8 @@
 
 ![GUI](https://github.com/longaspire/vita/blob/master/docs/wiki/images/gui-design.jpg)
   
-1. Before using the generator, you need to ensure that the database of the IFC space model has been established, otherwise it will report an error that the database does not exist. Therefore, before running VITA, you need to execute DB_Main in datagen.database to generate the moovework database. ** Also, you need to ensure that postgis_sample_21 has been established in the corresponding postgresql, the specific process can refer to the [link](page-setup-en) - postgis configuration. **
+1. Before using the generator, you need to ensure that the database of the IFC space model has been established, otherwise it will report an error that the database does not exist. Therefore, before running VITA, you need to execute DB_Main in datagen.database to generate the moovework database. 
+** Also, you need to ensure that postgis_sample_21 has been established in the corresponding postgresql, the specific process can refer to the [link](page-setup-en) - postgis configuration. **
   
 2. When interacting with the interface, first select the map to be uploaded (can be found in the source code /test-files), and then import them to the database. Note that after importing them into the database, 13 tables will be generated, 12 of which are in the IFC file. another is the template for the spatial database.
   
