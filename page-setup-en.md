@@ -20,7 +20,7 @@ When the postgis is installed, you will be prompted to choose whether to create 
 
 #### 2.1.2 Creating a spatial database template
 
-Refer to [link] (https://docs.bitnami.com/azure-templates/infrastructure/postgresql/configuration/create-postgis-template/), this tutorial is for the Linux environment. 
+Refer to [tutorial](https://blog.csdn.net/cnhome/article/details/6990090), this tutorial is for the Linux environment. 
 
 Note that you should type the following commands to create the template for VITA:
 
