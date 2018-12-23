@@ -4,7 +4,7 @@ This tool is developed in the Windows environment, the following instructions ar
 
 The generator uses PostgreSQL and PostGIS database to store DBI data. The space information of the building is automatically saved to the database after an import, so installing PostgreSQL and PostGIS is necessary. In addition, if you want to use the graphical interface to write the GUI of the generator. It is recommended to install SWT and Window Builder, it will be more convenient.
 
-[Download resources](page-downloads-cn)
+[Download resources](page-downloads-en)
 
 ## 2. Environment Configuration
 
