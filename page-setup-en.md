@@ -18,11 +18,11 @@ Also, when you are done, go to Stack Builder and select spatial extention to ins
 
 When the postgis is installed, you will be prompted to choose whether to create a spatial database. If you choose Yes, you will try to create a *database template*, but it is very likely that the creation will fail, so we need to manually create the spatial database template.
 
-#### 2.1.2 Creating a spatial database template
+#### 2.1.2 Creating a spatial database from template
 
-Refer to [tutorial](https://blog.csdn.net/cnhome/article/details/6990090), this tutorial is for the Linux environment. 
+Refer to [tutorial](http://www.postgis.org/docs/postgis_installation.html#templatepostgis), and a [blog](https://blog.csdn.net/cnhome/article/details/6990090).
 
-Note that you should type the following commands to create the template for VITA:
+Note that you should type the following commands instead, in order to create the template for VITA:
 
 ```
 $psql template1
